@@ -1,11 +1,8 @@
 # awesome-ai-research-learning
 AI prompt words that are useful in scientific research and learning
 
-## 📚 科研学习专用 AI Prompt 合集
-
-## ✨ 个人自用｜科研学习 AI Prompt 库
-
----
+## ✨ 个人自用｜科研学习 AI Prompt 库 📝 仓库初衷
+学习使用GitHub的第一个项目，收藏调教出来好用的科研学习提示词，初衷是集合起来方便自己使用，但是如果能帮到大家的话就更好了，欢迎大家收藏。
 
 ---
 ## 📂 仓库收录分类
@@ -16,11 +13,6 @@ AI prompt words that are useful in scientific research and learning
 - 📊 数据分析
 - 💻 科研编程
 - 📝 知识整理
-
----
-
-## 📝 仓库初衷
-学习使用GitHub的第一个项目，收藏调教出来好用的科研学习提示词，初衷是集合起来方便自己使用，但是如果能帮到大家的话就更好了，欢迎大家收藏。
 
 ---
 ## ⚙️ 使用说明
